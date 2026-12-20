@@ -1,0 +1,112 @@
+# ===================== CPVP BOT - config.yml =====================
+# Tüm yazılar messages.yml içindedir. Renkler: MiniMessage (<gradient:#FFD500:#FF7A00>),
+# &c gibi klasik kodlar ve &#RRGGBB hex de desteklenir.
+
+# Sorun giderme: true yaparsan bot kararları konsola yazılır
+debug: false
+
+# Bot çağırma bekleme süresi (saniye). 600 = 10 dakika
+cooldown-seconds: 600
+
+# Bot çağrılamayan dünyalar (AFK dünyanın adını buraya yaz)
+blocked-worlds:
+  - afk
+  - afk_world
+  - world_afk
+
+# Dünya spawn noktasının çevresinde bu yarıçapta (blok) bot çağrılamaz. 0 = kapalı
+spawn-block-radius: 100
+
+bot:
+  # MANNEQUIN = oyuncu görünümlü (Paper 1.21.9+). Yoksa otomatik ZOMBIE kullanılır.
+  entity-type: MANNEQUIN
+  # Botun kafasındaki tag: SARI-TURUNCU, küçük harf (small caps), bold, gradient
+  name-tag: "<bold><gradient:#FFD500:#FF7A00>ᴄᴘᴠᴘ ʙᴏᴛ</gradient></bold>"
+  # Tag'ın altındaki yazı (Mannequin). {difficulty} = zorluk adı
+  description: "{difficulty}"
+  # Oyuncuya olan uzaklık (blok): bot bu kadar önünde doğar
+  spawn-distance: 6
+  # Oyuncu bot'tan bu kadar uzaklaşırsa bot silinir
+  max-distance: 30
+  # Bot kristalleri/anchor haritayı bozsun mu? (false = bozmaz)
+  block-damage: false
+  # Botun kendi patlamalarından aldığı hasar çarpanı
+  self-explosion-multiplier: 0.3
+
+# Oyuncuya çağırınca komut ile set verdirmek istersen (örn. kit plugini)
+player-kit:
+  enabled: false
+  commands:
+    - "kit cpvp {player}"
+
+# ===================== ZORLUKLAR =====================
+# aliases: komutta yazılabilecek isimler (/cpvpbot kolay)
+# armor: IRON / DIAMOND / NETHERITE   protection: zırh Protection seviyesi
+# sword: kılıç materyali   sharpness: Keskinlik seviyesi
+# totems / gapples: botun totem ve altın elma sayısı
+# speed: hareket hızı (blok/tick)   melee-damage: kılıç hasarı   melee-interval: vuruş aralığı (tick)
+# explosive-interval: kristal/anchor aralığı (tick, 20 tick = 1 sn)
+# anchor-chance: anchor kullanma şansı (0-1)   detonate-delay: patlatma gecikmesi (tick)
+# accuracy: kristal isabeti. KÜÇÜK sayı = daha isabetli (1 = ayağının dibine koyar)
+# damage-multiplier: botun patlamalarının sana verdiği hasar çarpanı
+difficulties:
+  easy:
+    aliases: [kolay, easy]
+    display: "<green>ᴋᴏʟᴀʏ"
+    health: 20
+    armor: NETHERITE
+    protection: 4
+    sword: IRON_SWORD
+    sharpness: 1
+    totems: 20
+    gapples: 0
+    speed: 0.2
+    melee-damage: 3.0
+    melee-interval: 16
+    melee-range: 3.0
+    explosive-range: 12
+    explosive-interval: 24
+    anchor-chance: 0.5
+    detonate-delay: 6
+    accuracy: 2
+    damage-multiplier: 0.35
+  medium:
+    aliases: [orta, medium]
+    display: "<gold>ᴏʀᴛᴀ"
+    health: 20
+    armor: NETHERITE
+    protection: 4
+    sword: DIAMOND_SWORD
+    sharpness: 3
+    totems: 25
+    gapples: 2
+    speed: 0.25
+    melee-damage: 5.0
+    melee-interval: 12
+    melee-range: 3.2
+    explosive-range: 12
+    explosive-interval: 14
+    anchor-chance: 0.6
+    detonate-delay: 4
+    accuracy: 1
+    damage-multiplier: 0.55
+  hard:
+    aliases: [zor, hard]
+    display: "<red>ᴢᴏʀ"
+    health: 20
+    armor: NETHERITE
+    protection: 4
+    sword: NETHERITE_SWORD
+    sharpness: 5
+    totems: 30
+    gapples: 4
+    speed: 0.3
+    melee-damage: 7.0
+    melee-interval: 9
+    melee-range: 3.4
+    explosive-range: 12
+    explosive-interval: 8
+    anchor-chance: 0.7
+    detonate-delay: 2
+    accuracy: 1
+    damage-multiplier: 0.8

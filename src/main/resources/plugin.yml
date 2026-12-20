@@ -1,0 +1,20 @@
+name: CPVPBot
+version: 1.0.0
+main: dev.cpvpbot.CpvpBotPlugin
+api-version: '1.21'
+folia-supported: true
+description: Crystal PvP bot - kolay / orta / zor
+commands:
+  cpvpbot:
+    description: CPVP bot çağır
+    aliases: [cpvp, cbot]
+permissions:
+  cpvpbot.use:
+    description: Bot çağırma izni
+    default: true
+  cpvpbot.bypass:
+    description: Bekleme süresini yok sayar
+    default: op
+  cpvpbot.admin:
+    description: Reload ve yönetim
+    default: op

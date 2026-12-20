@@ -1,0 +1,32 @@
+# ===================== CPVP BOT - messages.yml =====================
+# MiniMessage, &c kodları ve &#RRGGBB desteklenir. Boş bırakırsan mesaj gönderilmez.
+# Liste olan anahtarlar (usage) çok satırlı gönderilir.
+# {prefix} her yerde kullanılabilir.
+
+prefix: "<gradient:#FFD500:#FF7A00><bold>ᴄᴘᴠᴘ ʙᴏᴛ</bold></gradient> <dark_gray>»</dark_gray> "
+
+no-permission: "{prefix}<red>Bunun için iznin yok."
+only-player: "{prefix}<red>Bu komutu sadece oyuncular kullanabilir."
+reload: "{prefix}<green>Config ve mesajlar yenilendi."
+unknown-difficulty: "{prefix}<red>Bilinmeyen zorluk: <yellow>{input}</yellow>. Kullanım: <yellow>/cpvpbot <kolay|orta|zor></yellow>"
+already-active: "{prefix}<red>Zaten aktif bir botun var. Silmek için <yellow>/cpvpbot remove</yellow>"
+blocked-world: "{prefix}<red>Bu dünyada bot çağıramazsın."
+blocked-spawn: "{prefix}<red>Spawn bölgesinde bot çağıramazsın. Biraz uzaklaş."
+cooldown: "{prefix}<red>Bot çağırmak için <yellow>{time}</yellow> beklemelisin."
+no-space: "{prefix}<red>Botun doğacağı uygun bir yer bulunamadı. Açık bir alana geç."
+error: "{prefix}<red>Bot oluşturulurken bir hata oluştu. Yetkiliye haber ver."
+summoned: "{prefix}<gray>Bot çağrıldı! Zorluk: {difficulty}<gray>. Ona hasar verdiğinde savaş başlar!"
+bot-awake: "{prefix}<yellow>Bot savaşa başladı!"
+totem-pop: "{prefix}<gold>Botun totemi patladı! <gray>Kalan totem: <yellow>{left}"
+bot-ate: "{prefix}<gold>Bot altın elma yedi! <gray>Kalan: <yellow>{left}"
+bot-defeated: "{prefix}<green>Botu yendin! GG <gray>({difficulty}<gray>)"
+bot-won: "{prefix}<red>Bot seni yendi! Tekrar denemek için bekleme süresini bekle."
+too-far: "{prefix}<red>Bottan çok uzaklaştın, bot silindi."
+removed: "{prefix}<gray>Bot silindi."
+no-active-bot: "{prefix}<red>Aktif bir botun yok."
+other-player-hit: "{prefix}<red>Bu bot sana ait değil!"
+usage:
+  - "{prefix}<yellow>Kullanım:"
+  - "<gray> /cpvpbot <green>kolay<gray> | <gold>orta<gray> | <red>zor <dark_gray>- <gray>bot çağır"
+  - "<gray> /cpvpbot remove <dark_gray>- <gray>botunu sil"
+  - "<gray> /cpvpbot reload <dark_gray>- <gray>yenile (admin)"
